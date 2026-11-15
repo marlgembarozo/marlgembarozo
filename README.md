@@ -16,7 +16,7 @@
 ~/about $ cat profile.txt
 name      : usr-Chr0nos
 role      : Student / Aspiring Developer
-location  : Who Knows?
+location  : Philippines
 focus     : Linux, Web development, Cybersecurity
 status    : Open to learning, collaboration, and new projects
 </pre>
