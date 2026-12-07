@@ -348,7 +348,7 @@ user support and IT operations.
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marlgembarozo&theme=github_dark&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&icon_color=3FB950&chart_color=3FB950" height="165" alt="GitHub statistics" />
- <p align="center">
+
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marlgembarozo&theme=github_dark&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&chart_color=3FB950" height="165" alt="Languages by repository" />
 </p>
 
