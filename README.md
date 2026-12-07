@@ -343,9 +343,17 @@ user support and IT operations.
 <h3> GITHUB STATISTICS</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marlgembarozo&show_icons=true&theme=github_dark&hide_border=true&title_color=3FB950&icon_color=3FB950&text_color=c9d1d9&bg_color=0d1117" height="165" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marlgembarozo&theme=github_dark&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&chart_color=3FB950" width="100%" alt="GitHub profile overview and contribution history" />
+</p>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marlgembarozo&layout=compact&theme=github_dark&hide_border=true&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117" height="165" alt="Most used languages" />
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marlgembarozo&theme=github_dark&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&icon_color=3FB950&chart_color=3FB950" height="165" alt="GitHub statistics" />
+ <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marlgembarozo&theme=github_dark&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&chart_color=3FB950" height="165" alt="Languages by repository" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=marlgembarozo&theme=github_dark&timeZone=Asia%2FManila&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&chart_color=3FB950" height="165" alt="Commit activity by day and hour in Asia/Manila time" />
 </p>
 
 <!-- 3D CONTRIBUTION GRAPH -->
