@@ -252,7 +252,6 @@ user support and IT operations.
       </a>
     </td>
   </tr>
-
   <tr>
     <td width="65%">
       <b>Oracle Certification 02</b><br />
@@ -343,9 +342,9 @@ user support and IT operations.
 <h3> GITHUB STATISTICS</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=usr-Chr0nos&show_icons=true&theme=github_dark&hide_border=true&title_color=3FB950&icon_color=3FB950&text_color=c9d1d9&bg_color=0d1117" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=marlgembarozo&show_icons=true&theme=github_dark&hide_border=true&title_color=3FB950&icon_color=3FB950&text_color=c9d1d9&bg_color=0d1117" height="165" alt="GitHub statistics" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usr-Chr0nos&layout=compact&theme=github_dark&hide_border=true&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117" height="165" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marlgembarozo&layout=compact&theme=github_dark&hide_border=true&title_color=3FB950&text_color=c9d1d9&bg_color=0d1117" height="165" alt="Most used languages" />
 </p>
 
 <!-- 3D CONTRIBUTION GRAPH -->
