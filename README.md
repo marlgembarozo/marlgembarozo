@@ -58,33 +58,35 @@ user support and IT operations.
 ===================================================== -->
 
 <h3><code>&gt; TECHNICAL SKILLS</code></h3>
+
 #### Operating Systems
+
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="Linux Icons/Arch3d.gif" height="70" alt="Arch Linux" />
+      <img src="Linux Icons/Arch3d.gif" height="90" alt="Arch Linux" />
       <br />
       <b>Arch Linux</b>
     </td>
     <td align="center" width="33%">
-      <img src="Linux Icons/mint3d.gif" height="70" alt="Linux Mint" />
+      <img src="Linux Icons/mint3d.gif" height="90" alt="Linux Mint" />
       <br />
       <b>Linux Mint</b>
     </td>
     <td align="center" width="33%">
-      <img src="Linux Icons/ubuntu3d.gif" height="70" alt="Ubuntu" />
+      <img src="Linux Icons/ubuntu3d.gif" height="90" alt="Ubuntu" />
       <br />
       <b>Ubuntu</b>
     </td>
     <td align="center" width="33%">
-      <img src="Linux Icons/windows3d.gif" height="70" alt="Windows" />
+      <img src="Linux Icons/windows3d.gif" height="90" alt="Windows" />
       <br />
       <b>Windows</b>
     </td>
   </tr>
       </td>
     <td align="center" width="33%">
-      <img src="Linux Icons/debian3d.gif" height="70" alt="Debian" />
+      <img src="Linux Icons/debian3d.gif" height="90" alt="Debian" />
       <br />
       <b>Debian</b>
     </td>
