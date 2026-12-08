@@ -389,7 +389,7 @@ user support and IT operations.
 <h3 align="left"><code>&gt; CONTACT</code></h3>
 
 <p align="left">
-  <a href="mailto:thisisuserchronos404@gmail.com">
+  <a href="mailto:marlgem.barozo@neu.edu.ph">
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email" />
   </a>
 
