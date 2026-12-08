@@ -92,42 +92,122 @@ user support and IT operations.
     </td>
 </table>
 
-#### Programming & Web Technologies
+#### #### Programming & Web Technologies
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="32" height="32" alt="PHP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="32" height="32" alt="Bash" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" />
+  </a>
+  <a href="https://www.php.net/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="32" height="32" alt="PHP" />
+  </a>
+  <a href="https://www.gnu.org/software/bash/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="32" height="32" alt="Bash" />
+  </a>
+  <a href="https://www.mysql.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" />
+  </a>
 </p>
-
 
 #### Tools & Platforms
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="32" height="32" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="32" height="32" alt="Visual Studio Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" width="32" height="32" alt="Neovim" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="32" height="32" alt="Eclipse" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Jaspersoft%20Studio-0d1117?style=flat-square&logoColor=3FB950" height="22" alt="Jaspersoft Studio" />
+  <a href="https://git-scm.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="32" height="32" alt="Git" />
+  </a>
+  <a href="https://github.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="32" height="32" alt="Visual Studio Code" />
+  </a>
+  <a href="https://neovim.io/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" width="32" height="32" alt="Neovim" />
+  </a>
+   <a href="https://www.vim.org/" target="_blank">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkc32IOCCdw11JbHPeB_uHzK_bht8XH_KSVdOJ3A1z2g&s=10" width="32" height="32" alt="Neovim" />
+  </a>
+  <a href="https://www.eclipse.org/ide/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="32" height="32" alt="Eclipse" />
+  </a>
+  <a href="https://www.figma.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" />
+  </a>
+  <a href="https://www.docker.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" />
+  </a>
+  <a href="https://www.jaspersoft.com/" target="_blank">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAChElEQVR4Ae2XA5DdUBSG/9oe1bZta1Dbbke1clPb5rC23UXOfbVtDWrbbubMItmXjfrG+83Eyf3P3BxdJBASRlB+qFpNKLIxRgVKYEIgKeIiAnkwYUJihIR+55JBoaZQaTMEvdC3v3G2R1CpJwywYYJuQZUD0XZLEvhiQiAlDyDoMQs5bYrWBUYUmh/17BAmHEgPT6iyGQQ9DBayNeAijAjZ2vD8AFyhRGaImuq/Prb3ZgOontlA2dxJvCQE3XEp9hhCroNCYyDkWAg6DpXumcfTupgNoJ12U14bgj46iP7k2VEiawB/E8EAe7zQOsOI0BYGGW3CPFWf7cTZejVQxEvkcHSYx/mGIEbKwlDorY34U6iyFbwitPaW4Wpiwt7UEHTbRvwAVC0LvDJhS3IIuhE8njwKE4qcaSM+w28mY6e0HnOe0eNzQdAPyxdVbSj8MpIq8b+2HFdWNng9Tbd6ia33LR6RzeR45u2uOXIEXbXw9K3wCycw7ayrNM2WCPoV56WXEEczwQ9DwjLbi9P5YH8KSjpyBPwwmrJzDbBNXrK6laeuM77INd4j3BMIemqfPaUar+Vcr6NfHB2eEy7h+i60YeYostwO2IfygAMpIKiHvq2ESl3hBkWWhqAzLorVKcsegAuJD6JmbLG+/XQhfg4TAhlhie4wHDLu4FoRJfzVXZmWRzkq4iMqUdyGonXgisWYyyr3BdyK0SmPDclyrgO2CG2b4YM3YBG+d0A/nuSuxnsn9Enf+sAN3N16FbDf9nIL7glB+0MgfIebTt95W8iAL2E95epbm/9edPBqhh1NPnAhfB2qnAohyyPEcFbjVYxKPaNK9AzeVBqMkVpDLrEhJIF/qUWiZfbjEHsAAAAASUVORK5CYII=" width="32" height="32" alt="Jaspersoft" />
+  </a>
+  <a href="https://obsidian.md/" target="_blank">
+    <img src="https://cdn.simpleicons.org/obsidian" width="32" height="32" alt="Obsidian" />
+  </a>
 </p>
 
 #### Networking & System Administration
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Linux%20Administration-0d1117?style=flat-square&logo=linux&logoColor=3FB950" height="22" alt="Linux Administration" />
-  <img src="https://img.shields.io/badge/SSH-0d1117?style=flat-square&logo=gnu-bash&logoColor=3FB950" height="22" alt="SSH" />
-  <img src="https://img.shields.io/badge/Tailscale-0d1117?style=flat-square&logo=tailscale&logoColor=3FB950" height="22" alt="Tailscale" />
-  <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=3FB950" height="22" alt="Docker" />
-  <img src="https://img.shields.io/badge/Firewall%20Management-0d1117?style=flat-square&logo=linux&logoColor=3FB950" height="22" alt="Firewall Management" />
-  <img src="https://img.shields.io/badge/DNS%20Administration-0d1117?style=flat-square&logo=cloudflare&logoColor=3FB950" height="22" alt="DNS Administration" />
+  <a href="https://www.linux.org/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" />
+  </a>
+  <a href="https://archlinux.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/archlinux" width="32" height="32" alt="Arch Linux" />
+  </a>
+  <a href="https://ubuntu.com/server" target="_blank">
+    <img src="https://cdn.simpleicons.org/ubuntu" width="32" height="32" alt="Ubuntu Server" />
+  </a>
+  <a href="https://tailscale.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/tailscale" width="32" height="32" alt="Tailscale" />
+  </a>
+  <a href="https://www.samba.org/" target="_blank">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADI0lEQVR4AcWXA2wmQRzF5+Op5tm2bdu2GZ2N2lFtBLVt27Zt2/9L5lJMe9uv+iVvNXqrt7Nooujs7KS3tLRMQZOJu7v70fj4+LWICpWVlQJlZWXCFRUVgqNWeYVQXV0d94+fP8TPnjtrB9toKOIT4tc8efJEZ+u2rWHbtm0L27FzR/COHTtCQHibtAaR9rEOHDjgs2jRoiwajdYlryD/AZEoLy8XOnjooBdCqHs8JSwiXOrl7XUQDcTJyekUk8Vs+1eZhrrwGoT3iccoqG/9i5cvWuXn589FfTEwMHhAHHyMrwCLxWpTV1d/2draykZ9MTQ0vD+UcwaT0U6n0zvpDHpH3zUV0ei0TriysIb+7t67a4QH/6+B/fv3+5qZmV1zcHA4Y21tfZFTubi4nHj06JHe4sWLM5OTk1cigIoBDU2N52iMgL60tbWfwjZlA5qams/HKgkhV9ra2lgjMoAdjzHUDXz89FGuqalpGjw0sOZEjY2N0/F3gLIB/Prx8fFVQ3zeuHnD+PLly5ac6OLFi9YXLlywkZKW+lpVVcVPwcD46fnz55pwNShdAVIeUFgT22AJCQuVhYSE7EAkdHV1H4/d2ZIjm4ubqw4yBZGwsLC4wmQy28fzFnBzc9fBNweRaKhv4ILUU1FReaOlrfX0r7S0noHwNkHEMl093UeQ9xs3bYzqZ4CHuxYbmBB+/PghMWIDXV1dNDRG/Pz5U5yygYyMjCU+Pj4H0BgiJib2i5KBjvYO5v0H9w1g3gZXABKsubl5KifCyQnbr169UqNkwNzc/CqbzW5dvmJ5CqTXyZMnnU+dOuXEiaAtpOeJEydcePl4q/vkAdlAdnb2wpUrVyaP2+vXNwe4uOrtHezPIIyjo+PpmzdvGg/bmNAR3h6uLimIeHh4aj09PQ8jDDx0L1680MANx1tnz561r66u5kN9gYnCrt27Avs6Hw/t3rM7YMjpmJ+f3z5+Af7Kq9eumhkbG9+EJNPT13uop6f3CIu8Tz7e9xjMqkxMTG6UlJSIouEQFxf/qaik+A5NFvBnFBoauh3P2yacjo4OBoQITCDRBNEDYHTPxtDpeoYAAAAASUVORK5CYII=" width="32" height="32" alt="Samba" />
+  </a>
+  <a href="https://www.wireguard.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/wireguard" width="32" height="32" alt="WireGuard" />
+  </a>
+  <a href="https://www.cloudflare.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/cloudflare" width="32" height="32" alt="Cloudflare" />
+  </a>
+</p>
+
+#### Cybersecurity & Network Security
+
+<p align="left">
+  <a href="https://nmap.org/" target="_blank">
+    <img src="https://nmap.org/images/nmap-logo-64px.svg" width="32" height="32" alt="Nmap" />
+  </a>
+  <a href="https://www.aircrack-ng.org/" target="_blank">
+    <img src="https://static.vecteezy.com/system/resources/previews/012/804/742/non_2x/shark-fin-flat-icon-free-vector.jpg" width="32" height="32" alt="Aircrack-ng" />
+  </a>
+  <a href="https://www.wireshark.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/wireshark" width="32" height="32" alt="Wireshark" />
+  </a>
+  <a href="https://www.kali.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/kalilinux" width="32" height="32" alt="Kali Linux" />
+  </a>
+</p>
+
+#### Server & Infrastructure Management
+
+<p align="left">
+  <a href="https://casaos.zimaspace.com/" target="_blank">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj_azzDEVTyVkS873joE24KXY_pkKxpTOIyGiSHYi3ueQlewPyl0T_YHU&s=10" height="32" alt="CasaOS" />
+  </a>
+  <a href="https://cosmos-cloud.io/" target="_blank">
+    <img src="https://cosmos-cloud.io/favicon.ico" height="32" alt="Cosmos Cloud" />
+  </a>
+  <a href="https://pi-hole.net/" target="_blank">
+    <img src="https://cdn.simpleicons.org/pihole" width="32" height="32" alt="Pi-hole" />
+  </a>
+  <a href="https://adguard.com/" target="_blank">
+    <img src="https://cdn.simpleicons.org/adguard" width="32" height="32" alt="AdGuard" />
+  </a>
+  <a href="https://nginx.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/nginx" width="32" height="32" alt="Nginx" />
+  </a>
 </p>
 
 ---
