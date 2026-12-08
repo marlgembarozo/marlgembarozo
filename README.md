@@ -140,7 +140,7 @@ user support and IT operations.
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" />
   </a>
   <a href="https://www.jaspersoft.com/" target="_blank">
-    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAChElEQVR4Ae2XA5DdUBSG/9oe1bZta1Dbbke1clPb5rC23UXOfbVtDWrbbubMItmXjfrG+83Eyf3P3BxdJBASRlB+qFpNKLIxRgVKYEIgKeIiAnkwYUJihIR+55JBoaZQaTMEvdC3v3G2R1CpJwywYYJuQZUD0XZLEvhiQiAlDyDoMQs5bYrWBUYUmh/17BAmHEgPT6iyGQQ9DBayNeAijAjZ2vD8AFyhRGaImuq/Prb3ZgOontlA2dxJvCQE3XEp9hhCroNCYyDkWAg6DpXumcfTupgNoJ12U14bgj46iP7k2VEiawB/E8EAe7zQOsOI0BYGGW3CPFWf7cTZejVQxEvkcHSYx/mGIEbKwlDorY34U6iyFbwitPaW4Wpiwt7UEHTbRvwAVC0LvDJhS3IIuhE8njwKE4qcaSM+w28mY6e0HnOe0eNzQdAPyxdVbSj8MpIq8b+2HFdWNng9Tbd6ia33LR6RzeR45u2uOXIEXbXw9K3wCycw7ayrNM2WCPoV56WXEEczwQ9DwjLbi9P5YH8KSjpyBPwwmrJzDbBNXrK6laeuM77INd4j3BMIemqfPaUar+Vcr6NfHB2eEy7h+i60YeYostwO2IfygAMpIKiHvq2ESl3hBkWWhqAzLorVKcsegAuJD6JmbLG+/XQhfg4TAhlhie4wHDLu4FoRJfzVXZmWRzkq4iMqUdyGonXgisWYyyr3BdyK0SmPDclyrgO2CG2b4YM3YBG+d0A/nuSuxnsn9Enf+sAN3N16FbDf9nIL7glB+0MgfIebTt95W8iAL2E95epbm/9edPBqhh1NPnAhfB2qnAohyyPEcFbjVYxKPaNK9AzeVBqMkVpDLrEhJIF/qUWiZfbjEHsAAAAASUVORK5CYII=" width="32" height="32" alt="Jaspersoft" />
+    <img src="https://cdn-1.webcatalog.io/catalog/jaspersoft/jaspersoft-icon-filled-256.webp?v=1745891749842" width="32" height="32" alt="Jaspersoft" />
   </a>
   <a href="https://obsidian.md/" target="_blank">
     <img src="https://cdn.simpleicons.org/obsidian" width="32" height="32" alt="Obsidian" />
@@ -163,7 +163,7 @@ user support and IT operations.
     <img src="https://cdn.simpleicons.org/tailscale" width="32" height="32" alt="Tailscale" />
   </a>
   <a href="https://www.samba.org/" target="_blank">
-    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAADI0lEQVR4AcWXA2wmQRzF5+Op5tm2bdu2GZ2N2lFtBLVt27Zt2/9L5lJMe9uv+iVvNXqrt7Nooujs7KS3tLRMQZOJu7v70fj4+LWICpWVlQJlZWXCFRUVgqNWeYVQXV0d94+fP8TPnjtrB9toKOIT4tc8efJEZ+u2rWHbtm0L27FzR/COHTtCQHibtAaR9rEOHDjgs2jRoiwajdYlryD/AZEoLy8XOnjooBdCqHs8JSwiXOrl7XUQDcTJyekUk8Vs+1eZhrrwGoT3iccoqG/9i5cvWuXn589FfTEwMHhAHHyMrwCLxWpTV1d/2draykZ9MTQ0vD+UcwaT0U6n0zvpDHpH3zUV0ei0TriysIb+7t67a4QH/6+B/fv3+5qZmV1zcHA4Y21tfZFTubi4nHj06JHe4sWLM5OTk1cigIoBDU2N52iMgL60tbWfwjZlA5qams/HKgkhV9ra2lgjMoAdjzHUDXz89FGuqalpGjw0sOZEjY2N0/F3gLIB/Prx8fFVQ3zeuHnD+PLly5ac6OLFi9YXLlywkZKW+lpVVcVPwcD46fnz55pwNShdAVIeUFgT22AJCQuVhYSE7EAkdHV1H4/d2ZIjm4ubqw4yBZGwsLC4wmQy28fzFnBzc9fBNweRaKhv4ILUU1FReaOlrfX0r7S0noHwNkHEMl093UeQ9xs3bYzqZ4CHuxYbmBB+/PghMWIDXV1dNDRG/Pz5U5yygYyMjCU+Pj4H0BgiJib2i5KBjvYO5v0H9w1g3gZXABKsubl5KifCyQnbr169UqNkwNzc/CqbzW5dvmJ5CqTXyZMnnU+dOuXEiaAtpOeJEydcePl4q/vkAdlAdnb2wpUrVyaP2+vXNwe4uOrtHezPIIyjo+PpmzdvGg/bmNAR3h6uLimIeHh4aj09PQ8jDDx0L1680MANx1tnz561r66u5kN9gYnCrt27Avs6Hw/t3rM7YMjpmJ+f3z5+Af7Kq9eumhkbG9+EJNPT13uop6f3CIu8Tz7e9xjMqkxMTG6UlJSIouEQFxf/qaik+A5NFvBnFBoauh3P2yacjo4OBoQITCDRBNEDYHTPxtDpeoYAAAAASUVORK5CYII=" width="32" height="32" alt="Samba" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUOKjkeumx0XAHhNkdNPVkF4AG3y3_hOWEnmN21zN7JA&s=10" width="32" height="32" alt="Samba" />
   </a>
   <a href="https://www.wireguard.com/" target="_blank">
     <img src="https://cdn.simpleicons.org/wireguard" width="32" height="32" alt="WireGuard" />
