@@ -128,7 +128,7 @@ user support and IT operations.
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neovim/neovim-original.svg" width="32" height="32" alt="Neovim" />
   </a>
    <a href="https://www.vim.org/" target="_blank">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkc32IOCCdw11JbHPeB_uHzK_bht8XH_KSVdOJ3A1z2g&s=10" width="32" height="32" alt="Neovim" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkc32IOCCdw11JbHPeB_uHzK_bht8XH_KSVdOJ3A1z2g&s=10" width="32" height="32" alt="Vim" />
   </a>
   <a href="https://www.eclipse.org/ide/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="32" height="32" alt="Eclipse" />
