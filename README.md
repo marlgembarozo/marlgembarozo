@@ -101,14 +101,8 @@ user support and IT operations.
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" />
   </a>
-  <a href="https://www.php.net/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="32" height="32" alt="PHP" />
-  </a>
   <a href="https://www.gnu.org/software/bash/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="32" height="32" alt="Bash" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" />
   </a>
 </p>
 
@@ -129,18 +123,12 @@ user support and IT operations.
   </a>
    <a href="https://www.vim.org/" target="_blank">
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkc32IOCCdw11JbHPeB_uHzK_bht8XH_KSVdOJ3A1z2g&s=10" width="32" height="32" alt="Vim" />
-  </a>
-  <a href="https://www.eclipse.org/ide/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="32" height="32" alt="Eclipse" />
-  </a>
   <a href="https://www.figma.com/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="32" height="32" alt="Figma" />
   </a>
   <a href="https://www.docker.com/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" height="32" alt="Docker" />
   </a>
-  <a href="https://www.jaspersoft.com/" target="_blank">
-    <img src="https://cdn-1.webcatalog.io/catalog/jaspersoft/jaspersoft-icon-filled-256.webp?v=1745891749842" width="32" height="32" alt="Jaspersoft" />
   </a>
   <a href="https://obsidian.md/" target="_blank">
     <img src="https://cdn.simpleicons.org/obsidian" width="32" height="32" alt="Obsidian" />
@@ -152,12 +140,6 @@ user support and IT operations.
 <p align="left">
   <a href="https://www.linux.org/" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="32" height="32" alt="Linux" />
-  </a>
-  <a href="https://archlinux.org/" target="_blank">
-    <img src="https://cdn.simpleicons.org/archlinux" width="32" height="32" alt="Arch Linux" />
-  </a>
-  <a href="https://ubuntu.com/server" target="_blank">
-    <img src="https://cdn.simpleicons.org/ubuntu" width="32" height="32" alt="Ubuntu Server" />
   </a>
   <a href="https://tailscale.com/" target="_blank">
     <img src="https://cdn.simpleicons.org/tailscale" width="32" height="32" alt="Tailscale" />
@@ -173,23 +155,6 @@ user support and IT operations.
   </a>
 </p>
 
-#### Cybersecurity & Network Security
-
-<p align="left">
-  <a href="https://nmap.org/" target="_blank">
-    <img src="https://nmap.org/images/nmap-logo-64px.svg" width="32" height="32" alt="Nmap" />
-  </a>
-  <a href="https://www.aircrack-ng.org/" target="_blank">
-    <img src="https://static.vecteezy.com/system/resources/previews/012/804/742/non_2x/shark-fin-flat-icon-free-vector.jpg" width="32" height="32" alt="Aircrack-ng" />
-  </a>
-  <a href="https://www.wireshark.org/" target="_blank">
-    <img src="https://cdn.simpleicons.org/wireshark" width="32" height="32" alt="Wireshark" />
-  </a>
-  <a href="https://www.kali.org/" target="_blank">
-    <img src="https://cdn.simpleicons.org/kalilinux" width="32" height="32" alt="Kali Linux" />
-  </a>
-</p>
-
 #### Server & Infrastructure Management
 
 <p align="left">
@@ -202,18 +167,53 @@ user support and IT operations.
   <a href="https://pi-hole.net/" target="_blank">
     <img src="https://cdn.simpleicons.org/pihole" width="32" height="32" alt="Pi-hole" />
   </a>
-  <a href="https://adguard.com/" target="_blank">
-    <img src="https://cdn.simpleicons.org/adguard" width="32" height="32" alt="AdGuard" />
-  </a>
   <a href="https://nginx.org/" target="_blank">
     <img src="https://cdn.simpleicons.org/nginx" width="32" height="32" alt="Nginx" />
   </a>
 </p>
 
 ---
+
+<h3 align="left"><code>&gt;CURRENTLY LEARNING</code></h3>
+
+#### Programming & Web Technologies
+ <a href="https://www.mysql.com/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" />
+  </a>
+  <a href="https://www.php.net/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="32" height="32" alt="PHP" />
+  </a>
+  
+  #### Tools & Platforms
+  
+<a href="https://www.jaspersoft.com/" target="_blank">
+    <img src="https://cdn-1.webcatalog.io/catalog/jaspersoft/jaspersoft-icon-filled-256.webp?v=1745891749842" width="32" height="32" alt="Jaspersoft" />
+  </a>
+   </a>
+  <a href="https://www.eclipse.org/ide/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" width="32" height="32" alt="Eclipse" />
+  </a>
+  
+ #### Cybersecurity & Networking
+  
+<p align="left">
+  <a href="https://nmap.org/" target="_blank">
+    <img src="https://nmap.org/images/nmap-logo-64px.svg" width="32" height="32" alt="Nmap" />
+  </a>
+  <a href="https://www.wireshark.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/wireshark" width="32" height="32" alt="Wireshark" />
+  </a>
+  <a href="https://www.kali.org/" target="_blank">
+    <img src="https://cdn.simpleicons.org/kalilinux" width="32" height="32" alt="Kali Linux" />
+  </a>
+    <a href="https://www.aircrack-ng.org/" target="_blank">
+    <img src="https://static.vecteezy.com/system/resources/previews/012/804/742/non_2x/shark-fin-flat-icon-free-vector.jpg" width="32" height="32" alt="Aircrack-ng" />
+  </a>  
+</p>
+  
 <!-- =====================================================
      EXPERIENCE & TECHNICAL INVOLVEMENT
-===================================================== -->
+===================================================== 
 
 <h3 align="left"><code>&gt; EXPERIENCE & INVOLVEMENT</code></h3>
 
@@ -224,11 +224,14 @@ user support and IT operations.
 </p>
 
 <ul>
-  <li>Set up and maintained personal Linux server environments.</li>
-  <li>Configured remote server access using SSH and Tailscale.</li>
-  <li>Managed firewall rules and network access.</li>
-  <li>Explored self-hosted services, DNS filtering, and container management.</li>
-  <li>Performed system maintenance and troubleshooting across Linux environments.</li>
+  <li>Set up and maintain personal Linux servers running Ubuntu Server and Arch Linux</li>
+  <li>Secure remote access with OpenSSH and SSH key authentication; use Tailscale for private network
+access and UFW to control traffic.</li>
+  <li>Configure Pi-hole for DNS filtering and manage self-hosted applications with CasaOS, COSMOS,
+Runtipi, and Docker.</li>
+  <li>Configure network connections with NetworkManager and troubleshoot TCP/IP, DNS, DHCP, and IP
+addressing issues</li>
+  <li>Used Termius to remotely access and manage Linux servers hosting self-hosted applications</li>
 </ul>
 
 <h4>Multimedia Technical Support</h4>
