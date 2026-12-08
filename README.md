@@ -10,8 +10,8 @@
 ===================================================== -->
 
 <h2 align="center">
-  <a href="https://github.com/usr-Chr0nos">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1200&color=3FB950&background=00000000&center=true&vCenter=true&width=800&height=50&lines=%24+whoami+%3E+usr-Chr0nos;%24+echo+%22Welcome+to+my+world%22;%24+cat+interests.txt;%24+git+commit+-m+%22Always+learning%22" alt="Welcome to my GitHub profile" />
+  <a href="https://github.com/marlgembarozo">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1200&color=3FB950&background=00000000&center=true&vCenter=true&width=800&height=50&lines=%24+whoami+%3E+marlgembarozo;%24+echo+%22Welcome+to+my+world%22;%24+cat+interests.txt;%24+git+commit+-m+%22Always+learning%22" alt="Welcome to my GitHub profile" />
   </a>
 </h2>
 
@@ -28,7 +28,7 @@
 <pre>
 ~/about $ cat profile.txt
 
-username  : usr-Chr0nos
+username  : marlgembarozo
 education : BSIT Student
 School    : New Era University
 location  : Philippines
@@ -313,7 +313,7 @@ user support and IT operations.
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3FB950" alt="Email" />
   </a>
 
-  <a href="https://github.com/usr-Chr0nos">
+  <a href="https://github.com/marlgembarozo">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=3FB950" alt="GitHub" />
   </a>
 </p>
@@ -358,7 +358,7 @@ user support and IT operations.
 
 <!-- 3D CONTRIBUTION GRAPH -->
 
-<h3> CONTRIBUTION GRAPH</code></h3>
+<h3><code>&gt; CONTRIBUTION GRAPH</code></h3>
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Graph" />
