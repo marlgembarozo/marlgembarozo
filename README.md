@@ -92,7 +92,7 @@ user support and IT operations.
     </td>
 </table>
 
-#### #### Programming & Web Technologies
+ #### Programming & Web Technologies
 
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
