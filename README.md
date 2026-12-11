@@ -331,7 +331,7 @@ addressing issues</li>
       <sub>Oracle | Oracle AI Database Certified Foundations Associate</sub>
     </td>
     <td align="center" width="35%">
-      <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=2283A9172FB4D7A3FE60B6B971D88C2362F7BE8C74802DA517637555FB56D80F">
+      <a href="(https://catalog-education.oracle.com/ords/certview/sharebadge?id=2283A9172FB4D7A3FE60B6B971D88C2362F7BE8C74802DA517637555FB56D80F)">
         <img src="https://img.shields.io/badge/VIEW%20CREDENTIAL-0d1117?style=for-the-badge&logo=oracle&logoColor=3FB950" alt="View certificate" />
       </a>
     </td>
@@ -339,10 +339,10 @@ addressing issues</li>
   <tr>
     <td width="65%">
       <b>Oracle Certification 02</b><br />
-      <sub>Oracle | [Certification Title]</sub>
+      <sub>Oracle | OCI Certified Foundations Associate</sub>
     </td>
     <td align="center" width="35%">
-      <a href="CERTIFICATE_2_URL">
+      <a href="(https://catalog-education.oracle.com/pls/certview/sharebadge?id=B3F65CCDAB9A03E494CAAC17D7F6875C7EAA05B7224EC6C9CDEBE22AE668DFF4)">
         <img src="https://img.shields.io/badge/VIEW%20CREDENTIAL-0d1117?style=for-the-badge&logo=oracle&logoColor=3FB950" alt="View certificate" />
       </a>
     </td>
@@ -351,10 +351,10 @@ addressing issues</li>
   <tr>
     <td width="65%">
       <b>Oracle Certification 03</b><br />
-      <sub>Oracle | [Certification Title]</sub>
+      <sub>Oracle | OCI Certified AI Foundations Associate</sub>
     </td>
     <td align="center" width="35%">
-      <a href="CERTIFICATE_3_URL">
+      <a href="(https://catalog-education.oracle.com/pls/certview/sharebadge?id=70D667CAB58F0A8AAEDCB403D424944A4E5D0AB613818CDD48AB884C84638612)">
         <img src="https://img.shields.io/badge/VIEW%20CREDENTIAL-0d1117?style=for-the-badge&logo=oracle&logoColor=3FB950" alt="View certificate" />
       </a>
     </td>
